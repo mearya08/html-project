@@ -1,0 +1,447 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Green Valley</title>
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.1/font/bootstrap-icons.css">
+  <link href="https://fonts.googleapis.com/css2?family=Great+Vibes&display=swap" rel="stylesheet">
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
+  <link rel="stylesheet" href="package.css">
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+</head>
+<body>
+
+<!-- Navigation Bar -->
+<nav class="navbar navbar-expand-lg navbar-light bg-light sticky-top">
+  <div class="container-fluid">
+    <!--logo -->
+    <a class="navbar-brand d-flex align-items-center" href="#">
+      <img src="weines/lg.png" alt="Logo" style="height:40px; margin-right:8px;">
+      <span class="fw-bold brand-text">Green Valley</span>
+    </a>
+
+    <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav">
+      <span class="navbar-toggler-icon"></span>
+    </button>
+
+    <div class="collapse navbar-collapse" id="navbarNav">
+      <ul class="navbar-nav ms-auto">
+        <li class="nav-item"><a class="nav-link" href="index.html">Home</a></li>
+        <li class="nav-item"><a class="nav-link" href="index.html">About Us</a></li>
+        <li class="nav-item"><a class="nav-link" href="gallery_blog.html">Gallery</a></li>
+        <li class="nav-item"><a class="nav-link" href="packages.html">Packages</a></li>
+        <li class="nav-item"><a class="nav-link" href="contact.html">Contact</a></li>
+      </ul>
+    </div>
+  </div>
+</nav>
+
+<!--BANNER-->
+<section class="contact-header">
+    <h1>Exclusive Suits</h1>    
+  </section>
+
+
+
+
+
+
+
+<!-- Packages-->
+<section id="packages" class="py-5">
+  <div class="container">
+
+    <!-- Carousel -->
+    <div id="packageCarousel" class="carousel slide" data-bs-ride="carousel">
+      <div class="carousel-inner">
+
+        <!-- Honeymoon-->
+        <div class="carousel-item active position-relative">
+          <img src="weines/honey.jpg" class="d-block w-100" alt="Honeymoon Suite">
+          <span class="offer-badge">20% OFF</span>
+          <div class="carousel-caption d-block rounded p-3">
+            <h3>Honeymoon Delight</h3>
+            <p>3 Days | Romantic Stay | Candlelight Dinner | Couple Spa</p>
+            <a href="#" class="btn main-btn" data-bs-toggle="modal" data-bs-target="#honeymoonModal">View Details</a>
+            <a href="#" class="btn main-btn" data-bs-toggle="modal" data-bs-target="#loginModal">Book Now</a>
+          </div>
+        </div>
+
+        <!-- Family-->
+        <div class="carousel-item position-relative">
+          <img src="weines/family.jpg" class="d-block w-100" alt="Family Suite">
+          <span class="offer-badge">Best Seller</span>
+          <div class="carousel-caption d-block rounded p-3">
+            <h3>Family Escape</h3>
+            <p>4 Days | Meals Included | Pool Access | City Tour</p>
+            <a href="#" class="btn main-btn" data-bs-toggle="modal" data-bs-target="#familyModal">View Details</a>
+            <a href="#" class="btn main-btn" data-bs-toggle="modal" data-bs-target="#loginModal">Book Now</a>
+          </div>
+        </div>
+
+        <!-- Weekend-->
+        <div class="carousel-item position-relative">
+          <img src="weines/week.jpg" class="d-block w-100" alt="Weekend Suite">
+          <span class="offer-badge">Limited Offer</span>
+          <div class="carousel-caption d-block rounded p-3">
+            <h3>Weekend Refresh</h3>
+            <p>2 Nights | Breakfast Included | Nature View Rooms</p>
+            <a href="#" class="btn main-btn" data-bs-toggle="modal" data-bs-target="#weekendModal">View Details</a>
+            <a href="#" class="btn main-btn" data-bs-toggle="modal" data-bs-target="#loginModal">Book Now</a>
+          </div>
+        </div>
+
+        <!-- Deluxe-->
+        <div class="carousel-item position-relative">
+          <img src="weines/deluxe.jpg" class="d-block w-100" alt="Deluxe Suite">
+          <span class="offer-badge">Special</span>
+          <div class="carousel-caption d-block rounded p-3">
+            <h3>Deluxe Comfort</h3>
+            <p>3 Days | Luxury Rooms | Pool Access | Breakfast & Dinner</p>
+            <a href="#" class="btn main-btn" data-bs-toggle="modal" data-bs-target="#deluxeModal">View Details</a>
+            <a href="#" class="btn main-btn" data-bs-toggle="modal" data-bs-target="#loginModal">Book Now</a>
+          </div>
+        </div>
+
+        <!-- Luxury-->
+        <div class="carousel-item position-relative">
+          <img src="weines/luxury.jpg" class="d-block w-100" alt="Luxury Suite">
+          <span class="offer-badge">Premium</span>
+          <div class="carousel-caption d-block rounded p-3">
+            <h3>Luxury Retreat</h3>
+            <p>5 Days | Private Villa | Personal Butler | Spa & Fine Dining</p>
+            <a href="#" class="btn main-btn" data-bs-toggle="modal" data-bs-target="#luxuryModal">View Details</a>
+            <a href="#" class="btn main-btn" data-bs-toggle="modal" data-bs-target="#loginModal">Book Now</a>
+          </div>
+        </div>
+
+        <!--Romantic-->
+        <div class="carousel-item position-relative">
+        <img src="weines/rm.jpg" class="d-block w-100" alt="Romantic Retreat">
+        <span class="offer-badge">Special Offer</span>
+        <div class="carousel-caption d-block rounded p-3">
+            <h3>Romantic Retreat</h3>
+            <p>3 Nights | Private Jacuzzi | Candlelight Dinner | Couple Massage</p>
+            <a href="#" class="btn main-btn" data-bs-toggle="modal" data-bs-target="#romanticModal">View Details</a>
+            <a href="#" class="btn main-btn" data-bs-toggle="modal" data-bs-target="#loginModal">Book Now</a>
+        </div>
+        </div>
+
+        <!-- Adventure Stay-->
+        <div class="carousel-item position-relative">
+        <img src="weines/adv.jpg" class="d-block w-100" alt="Adventure Stay">
+        <span class="offer-badge">Thrill Package</span>
+        <div class="carousel-caption d-block rounded p-3">
+            <h3>Adventure Stay</h3>
+            <p>2 Nights | Trekking | Bonfire Night | Outdoor Activities</p>
+            <a href="#" class="btn main-btn" data-bs-toggle="modal" data-bs-target="#adventureModal">View Details</a>
+            <a href="#" class="btn main-btn" data-bs-toggle="modal" data-bs-target="#loginModal">Book Now</a>
+        </div>
+        </div>
+
+      </div>
+
+      <!-- Controls -->
+      <button class="carousel-control-prev" type="button" data-bs-target="#packageCarousel" data-bs-slide="prev">
+        <span class="carousel-control-prev-icon"></span>
+      </button>
+      <button class="carousel-control-next" type="button" data-bs-target="#packageCarousel" data-bs-slide="next">
+        <span class="carousel-control-next-icon"></span>
+      </button>
+    </div>
+  </div>
+</section>
+
+<!-- Modals -->
+<!-- Honeymoon -->
+<div class="modal fade" id="honeymoonModal" tabindex="-1" aria-hidden="true">
+  <div class="modal-dialog modal-lg modal-dialog-centered">
+    <div class="modal-content modal-style">
+      <div class="modal-header border-0">
+        <h5 class="modal-title">Honeymoon Delight</h5>
+        <button type="button" class="btn-close" data-bs-dismiss="modal"></button>
+      </div>
+      <div class="modal-body">
+        <p><strong>Duration:</strong> 3 Days & 2 Nights</p>
+        <p><strong>Inclusions:</strong> Deluxe Suite, Spa Session, Candlelight Dinner, Beach Walk</p>
+        <p><strong>Price:</strong> ₹14,999 / couple</p>
+      </div>
+    </div>
+  </div>
+</div>
+
+<!-- Family -->
+<div class="modal fade" id="familyModal" tabindex="-1" aria-hidden="true">
+  <div class="modal-dialog modal-lg modal-dialog-centered">
+    <div class="modal-content modal-style">
+      <div class="modal-header border-0">
+        <h5 class="modal-title">Family Escape</h5>
+        <button type="button" class="btn-close" data-bs-dismiss="modal"></button>
+      </div>
+      <div class="modal-body">
+        <p><strong>Duration:</strong> 4 Days & 3 Nights</p>
+        <p><strong>Inclusions:</strong> Family Villa, All Meals, Pool Access, City Tour</p>
+        <p><strong>Price:</strong> ₹19,999 / family</p>
+      </div>
+    </div>
+  </div>
+</div>
+
+<!-- Weekend -->
+<div class="modal fade" id="weekendModal" tabindex="-1" aria-hidden="true">
+  <div class="modal-dialog modal-lg modal-dialog-centered">
+    <div class="modal-content modal-style">
+      <div class="modal-header border-0">
+        <h5 class="modal-title">Weekend Refresh</h5>
+        <button type="button" class="btn-close" data-bs-dismiss="modal"></button>
+      </div>
+      <div class="modal-body">
+        <p><strong>Duration:</strong> 2 Nights</p>
+        <p><strong>Inclusions:</strong> Deluxe Room, Breakfast, Nature View Balcony</p>
+        <p><strong>Price:</strong> ₹9,499 / person</p>
+      </div>
+    </div>
+  </div>
+</div>
+
+<!-- Deluxe -->
+<div class="modal fade" id="deluxeModal" tabindex="-1" aria-hidden="true">
+  <div class="modal-dialog modal-lg modal-dialog-centered">
+    <div class="modal-content modal-style">
+      <div class="modal-header border-0">
+        <h5 class="modal-title">Deluxe Comfort</h5>
+        <button type="button" class="btn-close" data-bs-dismiss="modal"></button>
+      </div>
+      <div class="modal-body">
+        <p><strong>Duration:</strong> 3 Days & 2 Nights</p>
+        <p><strong>Inclusions:</strong> Luxury Rooms, Pool Access, Breakfast & Dinner</p>
+        <p><strong>Price:</strong> ₹17,999 / person</p>
+      </div>
+    </div>
+  </div>
+</div>
+
+<!-- Luxury -->
+<div class="modal fade" id="luxuryModal" tabindex="-1" aria-hidden="true">
+  <div class="modal-dialog modal-lg modal-dialog-centered">
+    <div class="modal-content modal-style">
+      <div class="modal-header border-0">
+        <h5 class="modal-title">Luxury Retreat</h5>
+        <button type="button" class="btn-close" data-bs-dismiss="modal"></button>
+      </div>
+      <div class="modal-body">
+        <p><strong>Duration:</strong> 5 Days & 4 Nights</p>
+        <p><strong>Inclusions:</strong> Private Villa, Personal Butler, Spa & Fine Dining</p>
+        <p><strong>Price:</strong> ₹49,999 / person</p>
+      </div>
+    </div>
+  </div>
+</div>
+
+<!--Romantic Retreat -->
+<div class="modal fade" id="romanticModal" tabindex="-1" aria-hidden="true">
+  <div class="modal-dialog modal-lg modal-dialog-centered">
+    <div class="modal-content modal-style">
+      <div class="modal-header border-0">
+        <h5 class="modal-title">Romantic Retreat</h5>
+        <button type="button" class="btn-close" data-bs-dismiss="modal"></button>
+      </div>
+      <div class="modal-body">
+        <p><strong>Duration:</strong> 3 Nights</p>
+        <p><strong>Inclusions:</strong> Private Jacuzzi, Candlelight Dinner, Couple Massage, Nature Walk</p>
+        <p><strong>Price:</strong> ₹18,499 / couple</p>
+        <p>Indulge in a perfect romantic getaway with luxurious comforts and nature's calm beauty.</p>
+      </div>
+    </div>
+  </div>
+</div>
+
+<!--Adventure Stay -->
+<div class="modal fade" id="adventureModal" tabindex="-1" aria-hidden="true">
+  <div class="modal-dialog modal-lg modal-dialog-centered">
+    <div class="modal-content modal-style">
+      <div class="modal-header border-0">
+        <h5 class="modal-title">Adventure Stay</h5>
+        <button type="button" class="btn-close" data-bs-dismiss="modal"></button>
+      </div>
+      <div class="modal-body">
+        <p><strong>Duration:</strong> 2 Nights</p>
+        <p><strong>Inclusions:</strong> Trekking, Outdoor Activities, Bonfire Night, Adventure Guide</p>
+        <p><strong>Price:</strong> ₹12,999 / person</p>
+        <p>Enjoy an adventurous stay surrounded by nature with fun-filled activities and experiences.</p>
+      </div>
+    </div>
+  </div>
+</div>
+
+
+<!--LOGIN-->
+<div class="modal fade" id="loginModal" tabindex="-1" aria-labelledby="loginModalLabel" aria-hidden="true">
+  <div class="modal-dialog modal-dialog-centered">
+    <div class="modal-content login-box">
+
+      <div class="modal-header border-0">
+        <h5 class="modal-title" id="loginModalLabel">
+          <span class="fw-bold" style="color:#7a5c3c;">Login</span>
+        </h5>
+        <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Close"></button>
+      </div>
+
+      <div class="modal-body">
+        <div class="text-center mb-3">
+          <h3 class="fw-bold" style="color:#7a5c3c;">Green Valley Resort</h3>
+          <p class="small text-muted mb-3">To continue booking, please log in</p>
+        </div>
+
+        <form>
+          <div class="mb-3">
+            <label for="email" class="form-label fw-semibold" style="color:#7a5c3c;">Email</label>
+            <input type="email" class="form-control" id="email" placeholder="Enter your email" required>
+          </div>
+
+          <div class="mb-3">
+            <label for="password" class="form-label fw-semibold" style="color:#7a5c3c;">Password</label>
+            <input type="password" class="form-control" id="password" placeholder="Enter your password" required>
+          </div>
+
+          <div class="d-flex justify-content-between align-items-center mb-3">
+            <div>
+              <input type="checkbox" id="remember">
+              <label for="remember" class="small" style="color:#393E46;">Remember me</label>
+            </div>
+            <a href="#" class="small" style="color:#7a5c3c;">Forgot Password?</a>
+          </div>
+
+          <button type="submit" class="btn w-100" style="background-color:#7a5c3c; color:#fff;">Login</button>
+        </form>
+
+        <div class="text-center mt-3">
+          <small style="color:#393E46;">Don’t have an account?
+            <a href="#" data-bs-toggle="modal" data-bs-target="#registerModal" data-bs-dismiss="modal" style="color:#7a5c3c;">Register</a>
+          </small>
+        </div>
+      </div>
+    </div>
+  </div>
+</div>
+
+
+<!--REGISTER-->
+<!-- Register Modal -->
+<div class="modal fade" id="registerModal" tabindex="-1" aria-labelledby="registerModalLabel" aria-hidden="true">
+  <div class="modal-dialog modal-dialog-centered">
+    <div class="modal-content login-box">
+
+      <div class="modal-header border-0">
+        <h5 class="modal-title" id="registerModalLabel">
+          <span class="fw-bold" style="color:#7a5c3c;">Register</span>
+        </h5>
+        <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Close"></button>
+      </div>
+
+      <div class="modal-body">
+        <div class="text-center mb-3">
+          <h3 class="fw-bold" style="color:#7a5c3c;">Green Valley Resort</h3>
+          <p class="small text-muted mb-3">Create an account to start booking</p>
+        </div>
+
+        <form>
+          <div class="mb-3">
+            <label for="regName" class="form-label fw-semibold" style="color:#7a5c3c;">Full Name</label>
+            <input type="text" class="form-control" id="regName" placeholder="Enter your full name" required>
+          </div>
+
+          <div class="mb-3">
+            <label for="regEmail" class="form-label fw-semibold" style="color:#7a5c3c;">Email</label>
+            <input type="email" class="form-control" id="regEmail" placeholder="Enter your email" required>
+          </div>
+
+          <div class="mb-3">
+            <label for="regPassword" class="form-label fw-semibold" style="color:#7a5c3c;">Password</label>
+            <input type="password" class="form-control" id="regPassword" placeholder="Enter your password" required>
+          </div>
+
+          <div class="mb-3">
+            <label for="regConfirmPassword" class="form-label fw-semibold" style="color:#7a5c3c;">Confirm Password</label>
+            <input type="password" class="form-control" id="regConfirmPassword" placeholder="Confirm your password" required>
+          </div>
+
+          <button type="submit" class="btn w-100" style="background-color:#7a5c3c; color:#fff;">Register</button>
+        </form>
+
+        <div class="text-center mt-3">
+          <small style="color:#393E46;">Already have an account?
+            <a href="#" data-bs-toggle="modal" data-bs-target="#loginModal" data-bs-dismiss="modal" style="color:#7a5c3c;">Login</a>
+          </small>
+        </div>
+      </div>
+    </div>
+  </div>
+</div>
+
+
+
+
+<!-- Footer -->
+<footer id="contact" class="footer text-light pt-5 pb-4">
+  <div class="container text-md-left">
+    <div class="row text-md-left">
+
+      <div class="col-md-3 col-lg-3 col-xl-3 mx-auto mt-3">
+        <h5 class="footer-title mb-4">Green Valley Resort</h5>
+        <p>
+          Green Valley offers a serene escape 
+          into nature with luxurious comfort, warm hospitality, and 
+          unforgettable experiences that rejuvenate your soul.
+        </p>
+      </div>
+     
+      <div class="col-md-2 col-lg-2 col-xl-2 mx-auto mt-3">
+        <h5 class="footer-title mb-4">Quick Links</h5>
+        <ul class="list-unstyled">
+          <li><a href="index.html">Home</a></li>
+          <li><a href="packages.html">Packages</a></li>
+          <li><a href="index.html">Amenities</a></li>
+          <li><a href="gallery_blog.html">Gallery</a></li>
+          <li><a href="contact.html">Contact</a></li>
+        </ul>
+      </div>
+      
+      <div class="col-md-3 col-lg-3 col-xl-3 mx-auto mt-3">
+        <h5 class="footer-title mb-4">Popular Amenities</h5>
+        <ul class="list-unstyled">
+          <li>Free Wi-Fi</li>
+          <li>Private Balcony</li>
+          <li>Rain Shower</li>
+          <li>Mini Bar</li>
+          <li>24/7 Room Service</li>
+        </ul>
+      </div>
+     
+      <div class="col-md-4 col-lg-4 col-xl-4 mx-auto mt-3">
+        <h5 class="footer-title mb-4">Contact Us</h5>
+        <p><i class="bi bi-telephone-fill"></i> +91 223 334 2234</p>
+        <p><i class="bi bi-envelope-fill"></i> info@greenvalleyresort.com</p>
+        <p><i class="bi bi-geo-alt-fill"></i> Green Valley Road, Munnar, Kerala</p>
+        <div class="social-links mt-3">
+          <a href="#"><i class="bi bi-facebook"></i></a>
+          <a href="#"><i class="bi bi-instagram"></i></a>
+          <a href="#"><i class="bi bi-twitter"></i></a>
+          <a href="#"><i class="bi bi-youtube"></i></a>
+        </div>
+      </div>
+
+    </div>
+    <hr class="mb-4 mt-4" />
+    <div class="row align-items-center text-center">
+      <div class="col-12">
+        <p class="mb-0">© 2025 Green Valley Resort | All Rights Reserved</p>
+      </div>
+    </div>
+  </div>
+</footer>
+
+</body>
+</html>
+
